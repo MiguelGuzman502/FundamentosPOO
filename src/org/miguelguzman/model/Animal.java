@@ -9,5 +9,9 @@ package org.miguelguzman.model;
  * @author informatica
  */
 public class Animal {
+
+    String getNombre() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
     
 }
